@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.next/
+src/widgets/out/
+src/widgets/.next/
+*.log
+.env
+.DS_Store
